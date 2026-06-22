@@ -1,0 +1,25 @@
+# Compiled binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/queue-broker
+/broker
+
+# Test artifacts
+*.test
+*.out
+coverage.*
+
+# Go workspace / vendoring
+/vendor/
+go.work
+go.work.sum
+
+# Editor / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+spec.md
